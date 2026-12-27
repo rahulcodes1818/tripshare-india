@@ -8,7 +8,7 @@ dashboard behind it.
 
 ![TripShare India architecture and features](docs/architecture.png)
 
-> ## 🌐 Live: https://rahulkumar-devhub.github.io/tripshare-india/
+> ## 🌐 Live: https://rahulcodes1818.github.io/tripshare-india/
 >
 > Open the link — no setup needed. The frontend is live on GitHub
 > Pages and is connected to the live backend at
@@ -185,7 +185,7 @@ Server vars live in `server/.env` locally (template:
 | `JWT_SECRET` | **Yes** | JWT signing secret — long random string |
 | `JWT_EXPIRES_IN` | No (`7d`) | Token lifetime |
 | `ADMIN_NAME` / `ADMIN_EMAIL` / `ADMIN_PASSWORD` / `ADMIN_PHONE` / `ADMIN_CITY` | For seed/admin | Admin account created by seed / create-admin |
-| `CORS_ORIGINS` | Yes (split deploy) | Comma-separated **exact** frontend origins allowed cross-origin, e.g. `https://rahulkumar-devhub.github.io`. No wildcard: legacy `CLIENT_ORIGIN=*` is ignored (a specific `CLIENT_ORIGIN` value is still honoured as a fallback). Blank = defaults: localhost (any port) + `https://rahulkumar-devhub.github.io` |
+| `CORS_ORIGINS` | Yes (split deploy) | Comma-separated **exact** frontend origins allowed cross-origin, e.g. `https://rahulcodes1818.github.io`. No wildcard: legacy `CLIENT_ORIGIN=*` is ignored (a specific `CLIENT_ORIGIN` value is still honoured as a fallback). Blank = defaults: localhost (any port) + `https://rahulcodes1818.github.io` |
 | `APP_URL` | Yes | Public frontend URL used in password-reset email links |
 | `SMTP_HOST` / `SMTP_PORT` / `SMTP_SECURE` / `SMTP_USER` / `SMTP_PASS` / `SMTP_FROM` | For reset email | SMTP settings; Gmail needs an App Password (see DEPLOYMENT.md). Blank = reset emails disabled |
 | `RAZORPAY_KEY_ID` / `RAZORPAY_KEY_SECRET` / `RAZORPAY_WEBHOOK_SECRET` | For real payments | Keys blank = demo payment mode (current live state). Webhook secret verifies `POST /api/payments/webhook` |
@@ -242,7 +242,7 @@ Base: `/api` · Protected routes need `Authorization: Bearer <jwt>`.
 ## Deployment
 
 **Current live setup:** frontend on GitHub Pages
-(https://rahulkumar-devhub.github.io/tripshare-india/, built with
+(https://rahulcodes1818.github.io/tripshare-india/, built with
 `VITE_API_URL` from `client/.env.production`) → backend on Render
 free tier (https://tripshare-india-api.onrender.com, health check
 `/api/health`, sleeps when idle — ~50s wake with an in-app banner) →
