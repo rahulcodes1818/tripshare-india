@@ -8,7 +8,7 @@ dashboard behind it.
 
 ![TripShare India architecture and features](docs/architecture.png)
 
-> ## 🌐 Live: https://rahulcodes1818.github.io/tripshare-india/
+> ## 🌐 Live: https://rahulcodes1818.github.io/TripShare-India/
 >
 > Open the link — no setup needed. The frontend is live on GitHub
 > Pages and is connected to the live backend at
@@ -242,7 +242,7 @@ Base: `/api` · Protected routes need `Authorization: Bearer <jwt>`.
 ## Deployment
 
 **Current live setup:** frontend on GitHub Pages
-(https://rahulcodes1818.github.io/tripshare-india/, built with
+(https://rahulcodes1818.github.io/TripShare-India/, built with
 `VITE_API_URL` from `client/.env.production`) → backend on Render
 free tier (https://tripshare-india-api.onrender.com, health check
 `/api/health`, sleeps when idle — ~50s wake with an in-app banner) →
